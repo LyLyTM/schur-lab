@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schur-lab"
+version = "0.1.0"
+description = "Exact toy simulation of the three-colour off-diagonal Schur numbers S(3; 2, 2, k)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["schur_lab"]
